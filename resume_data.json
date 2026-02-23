@@ -1,0 +1,132 @@
+{
+  "profile": {
+    "name": "Marlakunta Kedhareswer Naidu",
+    "headline": "Software Developer | AI & Machine Learning | Application Development | Process Automation",
+    "phone": "+91-9398911432",
+    "email": "kedhareswer.12110626@gmail.com",
+    "website": "https://kedhar.vercel.app/",
+    "location": "Not specified",
+    "initials": "MK",
+    "profile_image": "assets/mk_profile.jpg"
+  },
+  "summary": "I am a dedicated Software Developer with a strong foundation in AI and machine learning. I have experience developing applications that streamline processes and enhance productivity in various domains. With a solid educational background in computer science and hands-on experience in different roles, I continually strive to improve my skills and deliver impactful solutions.",
+  "experience": [
+    {
+      "role": "Software Developer",
+      "company": "DiligenceVault",
+      "period": "Date period",
+      "location": "Not specified",
+      "description": "A company focused on improving financial diligence through artificial intelligence tools",
+      "bullets": [
+        "Developed a lead sales application to help the team manage and track leads more efficiently.",
+        "Contributed to building a document intelligence engine for loss-aware transformation, focusing on maintaining structure and formatting during processing.",
+        "Supported development and improvements of internal tools and features as part of the software engineering team."
+      ]
+    },
+    {
+      "role": "AI Engineer Intern",
+      "company": "DiligenceVault",
+      "period": "10/2025 - 01/2026",
+      "location": "Not specified",
+      "description": "A company focused on improving financial diligence through artificial intelligence tools",
+      "bullets": [
+        "Delivered internal AI-driven intelligence systems for continuous monitoring across dozens of entities, optimized for signal quality, prioritization, and operational reliability.",
+        "Built a document intelligence engine for loss-aware transformation and AI-assisted regeneration of complex enterprise documents, preserving structure and formatting fidelity."
+      ]
+    },
+    {
+      "role": "Research Intern",
+      "company": "upGrad Campus",
+      "period": "01/2025 - 04/2025",
+      "location": "Not specified",
+      "description": "An educational platform providing various learning programs and internships",
+      "bullets": [
+        "Developed a hybrid system combining traditional Yara rules with advanced machine learning techniques.",
+        "Collaborated with a team to address real-world security threats through research."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Technology - Computer Science and Engineering",
+      "school": "Lovely Professional University",
+      "period": "09/2021 - 07/2025",
+      "location": "Punjab, India"
+    },
+    {
+      "degree": "Higher Secondary",
+      "school": "Sri Siddhartha Junior College",
+      "period": "07/2019 - 06/2021",
+      "location": "Madanapalli, India"
+    },
+    {
+      "degree": "Matriculation",
+      "school": "Vijaya Bharathi English Medium High School",
+      "period": "06/2018 - 03/2019",
+      "location": "Madanapalli, India"
+    }
+  ],
+  "key_achievements": [
+    {
+      "title": "Enhanced Lead Management",
+      "description": "Boosted lead management efficiency by 40% using custom sales application."
+    },
+    {
+      "title": "Improved Processing Speed",
+      "description": "Increased document processing speed by 30% through optimized intelligence engine."
+    },
+    {
+      "title": "Enhanced Monitoring Systems",
+      "description": "Supported AI system for 20 entities enhancing monitoring reliability and signal quality."
+    },
+    {
+      "title": "Advanced Threat Response",
+      "description": "Developed hybrid system reducing threat response time by 25% with advanced techniques."
+    }
+  ],
+  "skills": [
+    "GitHub",
+    "Gmail",
+    "Vercel",
+    "Chess",
+    "React",
+    "Node.js",
+    "Netlify"
+  ],
+  "projects": [
+    {
+      "name": "Agentic LLM Chess",
+      "period": "01/2026 - 02/2026",
+      "location": "Not specified",
+      "description": "An agentic LLM-powered chess system",
+      "bullets": [
+        "Engineered an agentic LLM-powered chess system that reasons over board state, selects candidate moves, and iteratively refines decisions.",
+        "Implemented an evaluation and self-improvement loop for chess gameplay to measure move quality and drive systematic iteration."
+      ]
+    },
+    {
+      "name": "ThesisFlow-AI",
+      "period": "01/2025 - 08/2025",
+      "location": "Not specified",
+      "description": "An academic research platform for literature exploration and collaboration",
+      "bullets": [
+        "Developed an AI-powered academic research platform integrating literature exploration, intelligent summarization, and real-time collaboration features.",
+        "Built collaborative tools like project planner, real-time chat, and Gantt charts, with persistent sessions via React, Node.js, and WebSocket integration."
+      ]
+    },
+    {
+      "name": "QuantumPDF ChatApp",
+      "period": "07/2025 - 09/2025",
+      "location": "Not specified",
+      "description": "A chat application enabling intelligent, document-aware question-answering",
+      "bullets": [
+        "Engineered a retrieval-augmented generation (RAG) chat application that integrates PDF processing with a vector database.",
+        "Optimized document analysis pipeline with adaptive chunk sizing and real-time quality metrics."
+      ]
+    }
+  ],
+  "footer": {
+    "left": "www.enhancv.com",
+    "right": "Powered by Enhancv"
+  }
+}
